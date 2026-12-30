@@ -1,0 +1,25 @@
+From: Accounts Payable <invoices@supplier-billing.example.org>
+To: finance@example.com
+Subject: Invoice attached - payment failed, overdue remittance
+Date: Wed, 24 Dec 2026 11:20:00 +1100
+Message-ID: <inv-8841@supplier-billing.example.org>
+Authentication-Results: mx.example.com; spf=softfail smtp.mailfrom=supplier-billing.example.org; dkim=none; dmarc=none
+Received: from mail.supplier-billing.example.org by mx.example.com; Wed, 24 Dec 2026 11:20:03 +1100
+X-Synthetic-Sample: true - invented for this portfolio project
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY"
+
+--BOUNDARY
+Content-Type: text/plain; charset="utf-8"
+
+Hello, invoice attached. Payment failed and the remittance is overdue.
+Please enable macros to view the invoice and pay now via bank transfer.
+The archive password is in this email if the file asks for one (zip).
+
+--BOUNDARY
+Content-Type: application/vnd.ms-word.document.macroEnabled.12
+Content-Disposition: attachment; filename="Invoice_8841.docm"
+Content-Transfer-Encoding: base64
+
+U1lOVEhFVElDIG1hY3JvIGRvY3VtZW50IHBsYWNlaG9sZGVyIC0gbm90IGEgcmVhbCBkb2N1bWVudA==
+--BOUNDARY--

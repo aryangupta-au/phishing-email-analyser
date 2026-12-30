@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="Dashboard mockup">
+  <rect width="1200" height="720" fill="#eef2f7"/>
+  <rect x="40" y="36" width="1120" height="648" rx="16" fill="#ffffff" stroke="#d7dee8" stroke-width="2"/>
+  <circle cx="76" cy="72" r="8" fill="#f87171"/><circle cx="104" cy="72" r="8" fill="#fbbf24"/><circle cx="132" cy="72" r="8" fill="#34d399"/>
+  <text x="600" y="80" font-family="system-ui,sans-serif" font-size="17" fill="#5b6b7f" text-anchor="middle">localhost:5173 — Phishing Email Analyser triage dashboard (mockup, synthetic data)</text>
+  <text x="80" y="140" font-family="system-ui,sans-serif" font-size="32" font-weight="800" fill="#12263f">Triage queue</text>
+  <text x="80" y="170" font-family="system-ui,sans-serif" font-size="17" fill="#5b6b7f">Offline analysis — no URL is fetched, no DNS lookup is made.</text>
+  <g font-family="system-ui,sans-serif">
+    <g>
+      <rect x="80" y="196" width="240" height="104" rx="12" fill="#f4f6f9" stroke="#d7dee8"/>
+      <text x="104" y="232" font-size="15" fill="#5b6b7f">Cases</text>
+      <text x="104" y="278" font-size="40" font-weight="800" fill="#12263f">5</text>
+    </g>
+    <g>
+      <rect x="344" y="196" width="240" height="104" rx="12" fill="#f4f6f9" stroke="#d7dee8"/>
+      <text x="368" y="232" font-size="15" fill="#5b6b7f">Likely phishing or worse</text>
+      <text x="368" y="278" font-size="40" font-weight="800" fill="#b91c1c">4</text>
+    </g>
+    <g>
+      <rect x="608" y="196" width="240" height="104" rx="12" fill="#f4f6f9" stroke="#d7dee8"/>
+      <text x="632" y="232" font-size="15" fill="#5b6b7f">Average score</text>
+      <text x="632" y="278" font-size="40" font-weight="800" fill="#12263f">72.4</text>
+    </g>
+    <g>
+      <rect x="872" y="196" width="248" height="104" rx="12" fill="#f4f6f9" stroke="#d7dee8"/>
+      <text x="896" y="232" font-size="15" fill="#5b6b7f">Quarantined (malformed)</text>
+      <text x="896" y="278" font-size="40" font-weight="800" fill="#12263f">0</text>
+    </g>
+  </g>
+  <g font-family="system-ui,sans-serif" font-size="17">
+    <rect x="80" y="332" width="1040" height="46" fill="#12263f"/>
+    <text x="100" y="362" fill="#ffffff" font-weight="700">Verdict</text>
+    <text x="420" y="362" fill="#ffffff" font-weight="700">Sender</text>
+    <text x="760" y="362" fill="#ffffff" font-weight="700">Status</text>
+    <text x="940" y="362" fill="#ffffff" font-weight="700">Assignee</text>
+    <g>
+      <rect x="80" y="378" width="1040" height="56" fill="#ffffff"/>
+      <rect x="100" y="392" width="272" height="30" rx="15" fill="#7a1f1f"/>
+      <text x="116" y="413" fill="#ffffff" font-size="15" font-weight="700">High confidence phishing · 100</text>
+      <text x="420" y="413" fill="#1c2430">security@paypa1-secure-verify.xyz</text>
+      <text x="760" y="413" fill="#1c2430">triaging</text>
+      <text x="940" y="413" fill="#1c2430">aryan</text>
+    </g>
+    <g>
+      <rect x="80" y="434" width="1040" height="56" fill="#f8fafc"/>
+      <rect x="100" y="448" width="272" height="30" rx="15" fill="#7a1f1f"/>
+      <text x="116" y="469" fill="#ffffff" font-size="15" font-weight="700">High confidence phishing · 100</text>
+      <text x="420" y="469" fill="#1c2430">delivery@auspost-tracking-update.top</text>
+      <text x="760" y="469" fill="#1c2430">new</text>
+      <text x="940" y="469" fill="#1c2430">unassigned</text>
+    </g>
+    <g>
+      <rect x="80" y="490" width="1040" height="56" fill="#ffffff"/>
+      <rect x="100" y="504" width="272" height="30" rx="15" fill="#7a1f1f"/>
+      <text x="116" y="525" fill="#ffffff" font-size="15" font-weight="700">High confidence phishing · 85</text>
+      <text x="420" y="525" fill="#1c2430">invoices@supplier-billing.example.org</text>
+      <text x="760" y="525" fill="#1c2430">escalated</text>
+      <text x="940" y="525" fill="#1c2430">aryan</text>
+    </g>
+    <g>
+      <rect x="80" y="546" width="1040" height="56" fill="#f8fafc"/>
+      <rect x="100" y="560" width="170" height="30" rx="15" fill="#166534"/>
+      <text x="116" y="581" fill="#ffffff" font-size="15" font-weight="700">Low risk · 0</text>
+      <text x="420" y="581" fill="#1c2430">news@examplebank.com.au</text>
+      <text x="760" y="581" fill="#1c2430">benign</text>
+      <text x="940" y="581" fill="#1c2430">aryan</text>
+    </g>
+    <text x="80" y="648" font-size="16" fill="#5b6b7f">Selected case findings show every weight — e.g. [critical] +30 Brand name in subdomain · hxxp://paypal[.]com[.]secure-login-verify[.]xyz</text>
+  </g>
+</svg>

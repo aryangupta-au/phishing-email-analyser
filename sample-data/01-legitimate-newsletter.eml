@@ -1,0 +1,17 @@
+From: Example Bank <news@examplebank.com.au>
+To: customer@example.com
+Subject: Your monthly statement is ready
+Date: Mon, 22 Dec 2026 09:00:00 +1100
+Message-ID: <stmt-2026-12@examplebank.com.au>
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=examplebank.com.au; dkim=pass header.d=examplebank.com.au; dmarc=pass header.from=examplebank.com.au
+Received: from mail.examplebank.com.au (mail.examplebank.com.au [203.0.113.10]) by mx.example.com with ESMTPS; Mon, 22 Dec 2026 09:00:05 +1100
+X-Synthetic-Sample: true - invented for this portfolio project
+Content-Type: text/plain; charset="utf-8"
+
+Hi Aryan,
+
+Your December statement is ready in the app. No action is needed from this
+email. You can view it any time at https://www.examplebank.com.au/statements
+
+Thanks,
+Example Bank team

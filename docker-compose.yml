@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8765:8765"
+    volumes:
+      - cases-data:/data
+    restart: unless-stopped
+
+volumes:
+  cases-data:

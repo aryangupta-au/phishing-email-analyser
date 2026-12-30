@@ -1,0 +1,24 @@
+From: Australia Post <delivery@auspost-tracking-update.top>
+To: resident@example.com
+Subject: Final notice: parcel held, confirm your identity to release delivery
+Date: Thu, 25 Dec 2026 06:45:00 +0000
+Authentication-Results: mx.example.com; spf=fail; dkim=fail; dmarc=fail
+Received: from host.example.net by mx.example.com; Thu, 25 Dec 2026 06:45:01 +0000
+X-Synthetic-Sample: true - invented for this portfolio project
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="B2"
+
+--B2
+Content-Type: text/plain; charset="utf-8"
+
+Dear account holder, your parcel is held. Confirm your identity immediately
+and update your payment details here: https://bit.ly/3xAmPleTrack
+A small redelivery fee applies. Respond now - limited time.
+
+--B2
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="DeliveryLabel.pdf.exe"
+Content-Transfer-Encoding: base64
+
+U1lOVEhFVElDIHBsYWNlaG9sZGVyIGJ5dGVzIC0gbm90IGFuIGV4ZWN1dGFibGU=
+--B2--

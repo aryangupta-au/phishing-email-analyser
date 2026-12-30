@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="Architecture diagram">
+  <rect width="1200" height="640" fill="#f4f6f9"/>
+  <text x="600" y="48" font-family="system-ui,sans-serif" font-size="30" font-weight="800" fill="#12263f" text-anchor="middle">Architecture — layered, offline by design</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0 0 L8 3 L0 6 Z" fill="#46617f"/>
+    </marker>
+  </defs>
+  <g font-family="system-ui,sans-serif" text-anchor="middle">
+    <!-- inputs -->
+    <rect x="40" y="110" width="240" height="86" rx="12" fill="#ffffff" stroke="#b9cde6" stroke-width="2"/>
+    <text x="160" y="146" font-size="20" font-weight="700" fill="#12263f">.eml files</text>
+    <text x="160" y="174" font-size="15" fill="#5b6b7f">single · bulk directory</text>
+    <rect x="40" y="240" width="240" height="86" rx="12" fill="#ffffff" stroke="#b9cde6" stroke-width="2"/>
+    <text x="160" y="276" font-size="20" font-weight="700" fill="#12263f">CLI (argparse)</text>
+    <text x="160" y="304" font-size="15" fill="#5b6b7f">analyse · import · report</text>
+    <rect x="40" y="370" width="240" height="86" rx="12" fill="#ffffff" stroke="#b9cde6" stroke-width="2"/>
+    <text x="160" y="406" font-size="20" font-weight="700" fill="#12263f">React dashboard</text>
+    <text x="160" y="434" font-size="15" fill="#5b6b7f">TypeScript triage queue</text>
+    <!-- api + platform -->
+    <rect x="400" y="110" width="260" height="86" rx="12" fill="#dbeafe" stroke="#7aa7d9" stroke-width="2"/>
+    <text x="530" y="146" font-size="20" font-weight="700" fill="#12263f">REST API</text>
+    <text x="530" y="174" font-size="15" fill="#3c5875">http.server · JSON</text>
+    <rect x="400" y="270" width="260" height="110" rx="12" fill="#dbeafe" stroke="#7aa7d9" stroke-width="2"/>
+    <text x="530" y="308" font-size="20" font-weight="700" fill="#12263f">Platform service</text>
+    <text x="530" y="336" font-size="15" fill="#3c5875">case workflow · lists</text>
+    <text x="530" y="358" font-size="15" fill="#3c5875">stats · audit · quarantine</text>
+    <!-- analysis -->
+    <rect x="780" y="90" width="380" height="210" rx="12" fill="#fef3c7" stroke="#d9a441" stroke-width="2"/>
+    <text x="970" y="128" font-size="20" font-weight="700" fill="#12263f">Analysis engine (pure, no I/O)</text>
+    <text x="970" y="162" font-size="16" fill="#5b4a1f">headers: SPF/DKIM/DMARC, spoofing</text>
+    <text x="970" y="190" font-size="16" fill="#5b4a1f">urls: lookalikes, shorteners, defanging</text>
+    <text x="970" y="218" font-size="16" fill="#5b4a1f">attachments: macros, double extensions</text>
+    <text x="970" y="246" font-size="16" fill="#5b4a1f">content: urgency / credential / payment</text>
+    <text x="970" y="278" font-size="16" font-weight="700" fill="#7a1f1f">weighted score 0–100 + verdict band</text>
+    <!-- db + reports -->
+    <rect x="780" y="370" width="380" height="86" rx="12" fill="#dcfce7" stroke="#5da876" stroke-width="2"/>
+    <text x="970" y="406" font-size="20" font-weight="700" fill="#12263f">SQLite (sql/schema.sql)</text>
+    <text x="970" y="434" font-size="15" fill="#3f6350">cases · notes · lists · quarantine · audit</text>
+    <rect x="400" y="480" width="260" height="86" rx="12" fill="#ffffff" stroke="#b9cde6" stroke-width="2"/>
+    <text x="530" y="516" font-size="20" font-weight="700" fill="#12263f">Reports</text>
+    <text x="530" y="544" font-size="15" fill="#5b6b7f">JSON · standalone HTML</text>
+    <!-- arrows -->
+    <g stroke="#46617f" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+      <path d="M280 153 H392"/>
+      <path d="M280 283 H392"/>
+      <path d="M160 370 V196 H392" opacity="0.0"/>
+      <path d="M280 413 H392 V325"/>
+      <path d="M530 196 V262"/>
+      <path d="M660 300 H772 V210"/>
+      <path d="M660 345 H772 V405"/>
+      <path d="M530 380 V472"/>
+    </g>
+    <rect x="40" y="520" width="240" height="66" rx="12" fill="#fee2e2" stroke="#d98a8a" stroke-width="2"/>
+    <text x="160" y="548" font-size="16" font-weight="700" fill="#7a1f1f">Never: fetch URLs,</text>
+    <text x="160" y="572" font-size="16" font-weight="700" fill="#7a1f1f">DNS lookups, open attachments</text>
+  </g>
+</svg>

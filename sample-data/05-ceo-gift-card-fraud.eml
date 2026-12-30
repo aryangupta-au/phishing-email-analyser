@@ -1,0 +1,15 @@
+From: Chief Executive <ceo@company-mail.example.com>
+Reply-To: ceo-private@free-mail.example.net
+To: accounts@example.com
+Subject: Confidential request - handle this quietly
+Date: Fri, 26 Dec 2026 08:02:00 +1100
+Message-ID: <req-991@company-mail.example.com>
+Authentication-Results: mx.example.com; spf=none; dkim=none; dmarc=none
+X-Synthetic-Sample: true - invented for this portfolio project
+Content-Type: text/plain; charset="utf-8"
+
+Hi, I need you to buy gift cards for a client surprise and send me the codes.
+Keep this confidential, do not tell anyone, and do not call me about it -
+I am in meetings all day. This is urgent, act now.
+
+Sent from my phone

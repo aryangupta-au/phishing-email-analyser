@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phishing-email-analyser"
+version = "1.0.0"
+description = "Offline, explainable phishing email (.eml) risk analysis with case management"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Aryan Gupta" }]
+dependencies = []
+
+[project.scripts]
+phishing-analyser = "phishing_analyser.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
